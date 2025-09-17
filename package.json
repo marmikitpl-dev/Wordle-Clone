@@ -1,0 +1,17 @@
+{
+  "name": "wordl-clone-root",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"yarn --cwd server dev\" \"yarn --cwd client dev\"",
+    "start": "yarn --cwd server start",
+    "build": "yarn --cwd client build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

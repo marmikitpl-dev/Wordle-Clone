@@ -1,0 +1,30 @@
+# Node
+node_modules/
+
+# Env files
+.env
+.env.*
+server/.env
+
+# Build outputs
+client/dist/
+client/.vite/
+
+# Caches
+*.cache/
+.cache/
+
+# Editor/OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Coverage
+coverage/
+
+# Misc
+*.local

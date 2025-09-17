@@ -1,0 +1,47 @@
+# Core: normalize line endings
+* text=auto eol=lf
+
+# Windows scripts should keep CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Unix scripts explicit LF
+*.sh text eol=lf
+*.ps1 text eol=lf
+
+# Source files explicit LF
+*.js  text eol=lf
+*.jsx text eol=lf
+*.ts  text eol=lf
+*.tsx text eol=lf
+*.json text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.md   text eol=lf
+*.css  text eol=lf
+*.scss text eol=lf
+*.html text eol=lf
+*.svg  text eol=lf
+
+# Treat these as binary (no diff)
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.pdf  binary
+*.ttf  binary
+*.woff binary
+*.woff2 binary
+*.eot  binary
+*.mp4  binary
+*.mov  binary
+*.ogg  binary
+*.mp3  binary
+*.wav  binary
+
+# Lockfiles are text; keep normalized and diffable
+package-lock.json text eol=lf
+pnpm-lock.yaml    text eol=lf
+yarn.lock         text eol=lf
